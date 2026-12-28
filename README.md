@@ -1,16 +1,131 @@
-## Hi there 👋
+# Jennifer Ifunanya Anyanebechi
 
-<!--
-**JenniferAnyanebechi/JenniferAnyanebechi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Telecommunications Engineer | Wireless Communications | Embedded Systems | Electronics & Engineering Research
 
-Here are some ideas to get you started:
+I am a **Telecommunications Engineer and First-Class graduate of the Air Force Institute of Technology (AFIT), Kaduna, Nigeria**, with a CGPA of **4.59/5.00** and recognition as the **Best Graduating Student in the Telecommunications Engineering Department**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My academic and professional interests centre on wireless communications, telecommunications systems, embedded technologies, electronic engineering and the development of practical technology solutions.
+
+I combine a strong engineering foundation with hands-on hardware prototyping, telecommunications support experience and applied research. I am particularly interested in advancing communication technologies and connected systems through engineering innovation, experimental development and research.
+
+---
+
+## 🎓 Education & Academic Distinction
+
+**B.Eng. Telecommunications Engineering**  
+Air Force Institute of Technology (AFIT), Kaduna, Nigeria | 2021–2025
+
+- First-Class Honours
+- CGPA: 4.59/5.00
+- Best Graduating Student, Telecommunications Engineering Department
+
+## 🔬 Research Interests
+
+My research interests include:
+
+- Wireless and Digital Communications
+- Wireless Communication Systems and Networks
+- Embedded Systems and Microcontroller Applications
+- Internet of Things (IoT) and Connected Devices
+- GPS/GSM-Based Tracking and Communication Systems
+- Electronic Engineering and Hardware Prototyping
+- Communication Systems Design, Testing and Performance Evaluation
+
+I am particularly interested in research that connects theoretical engineering principles with experimental development and real-world applications.
+
+## 📄 Research & Conference Contribution
+
+### Low-Cost GPS-GSM Wearable Tracker with Emergency Alerting for Personal Safety
+
+**Conference:** IEEE NIGERCON 2026
+
+This research involved the design and construction of a wearable tracking prototype integrating GPS positioning and GSM communication to support personal safety through emergency notifications.
+
+The study evaluated positioning performance, emergency SMS delivery and battery endurance under indoor and outdoor test conditions.
+
+**Technologies and components:**
+- Arduino Nano (ATmega328P)
+- NEO-6M GPS module
+- SIM800L GSM module
+- Lithium-ion battery and voltage regulation
+- Embedded hardware integration
+
+**Selected reported experimental results:**
+- 90% SMS delivery success rate.
+- 8 metres outdoor GPS deviation.
+- 10 metres indoor GPS deviation.
+- 66.7 hours reported standby battery endurance.
+- 4 hours reported active battery endurance.
+
+**Research authors:** Jennifer Anyanebechi, Christopher Alabi, Franklin Njoku and Adetola Adelaja.
+
+🔗 [Explore the project repository, diagrams and prototype photographs](https://github.com/JenniferAnyanebechi/gps-gsm-wearable-tracker)
+
+## 🛠️ Engineering & Technical Competencies
+
+| Area | Technologies and Capabilities |
+|---|---|
+| Telecommunications | Wireless communications, GSM, GPS, telecommunications systems |
+| Networking | Cisco networking, network infrastructure, network troubleshooting |
+| Embedded Systems | Arduino Nano, ATmega328P, microcontroller-based prototyping |
+| Electronics | Hardware integration, electronic prototyping, circuit testing |
+| Internet of Things | GPS-GSM applications, connected-device concepts |
+| IT Support | Technical troubleshooting, equipment maintenance, telephony support |
+| Research | Experimental testing, technical documentation, performance evaluation |
+
+**Tools and technologies:** Arduino IDE, TinyGPS++, GSM AT commands, Multisim and Microsoft Office.
+
+## 💼 Professional & Practical Experience
+
+### Telecommunications & Technical Support — Nigeria Police Force Headquarters, Abuja
+**National Youth Service Corps (NYSC) | 2025–2026**
+
+- Telecommunications and intercom infrastructure support.
+- Communication equipment troubleshooting and maintenance.
+- Network maintenance and technical support.
+- Technical documentation, equipment records and operational coordination.
+
+### Industrial Trainee — Broadcast & Telecommunications Engineering
+**NTA International, Abuja | 2024**
+
+- Practical exposure to broadcast and telecommunications engineering.
+- Technical support and equipment-related activities.
+
+### Industrial Trainee — Network Infrastructure
+**441 CIS Group, Nigerian Air Force Base, Kaduna | 2023–2024**
+
+- Network installation and maintenance.
+- Connectivity troubleshooting and infrastructure support.
+
+### Engineering Education & Technical Training
+
+- Academic Tutor and Peer Educator, Air Force Institute of Technology.
+- Robotics and Coding Training Facilitator, 301 HAG.
+
+## 🏅 Professional Memberships & Development
+
+- Graduate Member, Nigerian Society of Engineers (NSE).
+- Graduate Member, Council for the Regulation of Engineering in Nigeria (COREN).
+- Cisco networking certification.
+
+## 🤝 Research Collaboration & Career Interests
+
+I welcome opportunities to contribute to engineering research, technology development, telecommunications projects and practical technical innovation.
+
+My interests include:
+
+- Fully funded Master's and PhD research opportunities.
+- Research assistantships and university laboratory opportunities.
+- Telecommunications and wireless engineering positions.
+- Electronics, embedded systems and hardware development.
+- Network infrastructure, IT support and technical engineering roles.
+- International research collaborations and engineering innovation.
+
+I am open to connecting with university faculty, research groups, engineering professionals, technology organisations and prospective collaborators.
+
+## 📬 Connect With Me
+
+- **LinkedIn:** [Jennifer Ifunanya Anyanebechi](https://www.linkedin.com/in/jennifer-anyanebechi-/)
+- **GitHub:** [JenniferAnyanebechi](https://github.com/JenniferAnyanebechi)
+- **Featured Engineering Project:** [GPS-GSM Wearable Tracker](https://github.com/JenniferAnyanebechi/gps-gsm-wearable-tracker)
+
