@@ -53,6 +53,10 @@ I am particularly interested in research that connects theoretical engineering p
 
 **Conference:** IEEE NIGERCON 2026
 
+**Paper ID:** 279  
+**eCF Number:** 806355  
+**Publication Status:** Accepted for inclusion in the IEEE NIGERCON 2026 Conference Proceedings.
+
 This research involved the design and construction of a wearable tracking prototype integrating GPS positioning and GSM communication to support personal safety through emergency notifications.
 
 The study evaluated positioning performance, emergency SMS delivery and battery endurance under indoor and outdoor test conditions.
