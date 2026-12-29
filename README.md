@@ -73,7 +73,9 @@ The study evaluated positioning performance, emergency SMS delivery and battery 
 
 **Research authors:** Jennifer Anyanebechi, Christopher Alabi, Franklin Njoku and Adetola Adelaja.
 
-🔗 [Explore the project repository, diagrams and prototype photographs](https://github.com/JenniferAnyanebechi/gps-gsm-wearable-tracker)
+🔗 **Explore the Project:** [GPS-GSM Wearable Tracker](https://github.com/JenniferAnyanebechi/gps-gsm-wearable-tracker)
+
+View the project documentation, system diagrams, prototype photographs, implementation details and experimental results.
 
 ## 🛠️ Engineering & Technical Competencies
 
