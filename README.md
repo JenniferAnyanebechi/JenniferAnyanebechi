@@ -1,3 +1,4 @@
+![Jennifer Anyanebechi - Engineering Profile](github-banner.png)
 # Jennifer Ifunanya Anyanebechi
 
 ### Telecommunications Engineer | Wireless Communications | Embedded Systems | Electronics & Engineering Research
