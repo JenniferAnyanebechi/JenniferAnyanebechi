@@ -126,7 +126,7 @@ View the project documentation, system diagrams, prototype photographs, implemen
 
 - Graduate Member, Nigerian Society of Engineers (NSE).
 - Graduate Member, Council for the Regulation of Engineering in Nigeria (COREN).
-- Cisco networking certification.
+- Cisco networking knowledge and practical skills development.
 
 ## 🤝 Research Collaboration & Career Interests
 
