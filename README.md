@@ -10,6 +10,20 @@ I combine a strong engineering foundation with hands-on hardware prototyping, te
 
 ---
 
+## 💻 Technologies & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/MATLAB-Intermediate-orange?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB Intermediate" />
+  <img src="https://img.shields.io/badge/Arduino-Practical%20Experience-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-Basic%20Familiarity-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C and C++" />
+  <img src="https://img.shields.io/badge/Cisco-Networking%20Knowledge-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking" />
+  <img src="https://img.shields.io/badge/Multisim-Electronics%20Design-0076A8?style=for-the-badge" alt="Multisim" />
+  <img src="https://img.shields.io/badge/GPS%2FGSM-Communication%20Systems-4CAF50?style=for-the-badge" alt="GPS GSM" />
+  <img src="https://img.shields.io/badge/IoT-Connected%20Devices-6A5ACD?style=for-the-badge" alt="Internet of Things" />
+  <img src="https://img.shields.io/badge/GitHub-Version%20Control-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+---
+
 ## 🎓 Education & Academic Distinction
 
 **B.Eng. Telecommunications Engineering**  
