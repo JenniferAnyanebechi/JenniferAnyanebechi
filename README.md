@@ -147,5 +147,6 @@ I am open to connecting with university faculty, research groups, engineering pr
 
 - **LinkedIn:** [Jennifer Ifunanya Anyanebechi](https://www.linkedin.com/in/jennifer-anyanebechi-/)
 - **GitHub:** [JenniferAnyanebechi](https://github.com/JenniferAnyanebechi)
+- **ORCID:** [0009-0008-9056-7065](https://orcid.org/0009-0008-9056-7065)
 - **Featured Engineering Project:** [GPS-GSM Wearable Tracker](https://github.com/JenniferAnyanebechi/gps-gsm-wearable-tracker)
 
